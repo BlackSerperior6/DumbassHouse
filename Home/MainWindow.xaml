@@ -55,10 +55,11 @@
                 </StackPanel>
             </GroupBox>
 
-            <GroupBox Header="Кондиционер" Margin="0,10,0,10">
+            <GroupBox Header="Кондиционер" Margin="0,10,0,10" Height="72">
                 <StackPanel>
                     <RadioButton Name="ACHeatRadio" Content="Нагрев" IsChecked="True"/>
                     <RadioButton Name="ACCoolRadio" Content="Охлаждение"/>
+                    <RadioButton Name="ACDisabledRadio" Content="Выключить"/>
                 </StackPanel>
             </GroupBox>
 

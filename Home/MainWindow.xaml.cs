@@ -233,7 +233,7 @@ namespace SmartHomeSimulator
                         double dist = Math.Sqrt(dx * dx + dy * dy);
                         if (dist <= 8)
                         {
-                            double effect = 4 * dt * (1 - dist / 8);
+                            double effect = 4 * dt * (1 - dist / 8) * ((bool) ACDisabledRadio.IsChecked ? 0 : 1);
                             current += ACCoolRadio.IsChecked == true ? -effect : effect;
                         }
                     }
